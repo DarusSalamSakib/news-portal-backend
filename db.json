@@ -1,0 +1,103 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Rahman",
+      "email": "alice@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Karim Hossain",
+      "email": "karim@example.com"
+    },
+    {
+      "id": "3",
+      "name": "Nusrat Jahan",
+      "email": "nusrat@example.com"
+    },
+    {
+      "id": "1770479475190",
+      "name": "Test User",
+      "email": "test1770479475174@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770479682247",
+      "name": "Test User",
+      "email": "test1770479682229@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770479913485",
+      "name": "Test User",
+      "email": "test1738943@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770479930868",
+      "name": "Test User",
+      "email": "test1@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770480136618",
+      "name": "Test User",
+      "email": "test1770480136603@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770480207756",
+      "name": "Test User",
+      "email": "test2@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770480312807",
+      "name": "Test User",
+      "email": "test1770480312806@example.com",
+      "password": "password123"
+    },
+    {
+      "id": "1770480333382",
+      "name": "Test User",
+      "email": "test1770480333379@example.com",
+      "password": "password123"
+    }
+  ],
+  "news": [
+    {
+      "id": "1",
+      "title": "Govt Announces New Tech Park",
+      "body": "A new state-of-the-art tech park will be established in Dhaka to boost the IT sector...nm ",
+      "author_id": 1,
+      "comments": [
+        {
+          "id": 1,
+          "text": "Great initiative!",
+          "user_id": 2,
+          "timestamp": "2025-12-04T10:30:00Z"
+        },
+        {
+          "id": 2,
+          "text": "Hope this brings more jobs.",
+          "user_id": 3,
+          "timestamp": "2025-12-04T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Local Startup Wins Innovation Award",
+      "body": "A Dhaka-based startup has won an international innovation award for AI-driven solutions...",
+      "author_id": 2,
+      "comments": []
+    },
+    {
+      "id": "d8c3",
+      "title": "jkn",
+      "body": "jbnn jnmkl,n kmm,n km",
+      "author_id": 0,
+      "comments": []
+    }
+  ]
+}
